@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SistemaExperto.Console/SistemaExperto.Console.csproj" />
+    <Project Path="src/SistemaExperto.Core/SistemaExperto.Core.csproj" />
+    <Project Path="src/SistemaExperto.Web/SistemaExperto.Web.csproj" />
+  </Folder>
+</Solution>
